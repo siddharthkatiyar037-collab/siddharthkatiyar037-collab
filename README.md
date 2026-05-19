@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=200&section=header&text=Siddharth%20Katiyar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Competitive%20Programmer%20%7C%20Builder&descAlignY=58&descSize=18&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d9ff,100:0d1117&height=200&section=header&text=Siddharth%20Katiyar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20ML%20Engineer%20%7C%20Competitive%20Programmer%20%7C%20Builder&descAlignY=58&descSize=18&animation=fadeIn)
 
 ### `AI & ML Engineer` · `Competitive Programmer` · `Builder`
 
@@ -175,7 +175,11 @@ Always building. Always learning. The next project is being debugged as you read
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/siddharth_katiyar?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/siddharth_katiyar)
+[![LeetCode Stats](https://leetcode-badge-showcase.vercel.app/api?username=siddharth_katiyar&theme=dark)](https://leetcode.com/u/siddharth_katiyar)
+
+<br>
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-siddharth__katiyar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/siddharth_katiyar)
 
 </div>
 
